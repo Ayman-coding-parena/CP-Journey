@@ -7,4 +7,32 @@
 // URL: https://codeforces.com/contest/43/submission/43
 // Solved on: 2026-12-13T07:42:39.227Z
 
-// source not captured automatically - open the submission page and copy it manually
+#include <bits/stdc++.h>
+using namespace std;
+ 
+int main() {
+    ios::sync_with_stdio(false);
+    cin.tie(0);
+ 
+    int n; cin>>n;
+    vector<string>arr(n);
+    string a,b;
+    for(int i=0;i<n;i++) cin>>arr[i];
+    a=arr[0];
+    for(int i=1;i<n;i++){
+        if(arr[i]!=arr[i-1]){
+            b=arr[i];
+            break;
+        }
+    }
+    int freqa=0,freqb=0;
+    for(int i=0;i<n;i++){
+        if(arr[i]==a) freqa++;
+        else freqb++;
+    }
+    if(freqa>freqb) cout<<a<<endl;
+    else cout<<b<<endl;
+ 
+ 
+    return 0;
+}
