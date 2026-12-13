@@ -1,6 +1,6 @@
 // Problem: AB
 // Platform: atcoder
-// Contest: Atcoder Beginner Contest
+// Contest: Atcoder Beginner Contest 
 // Rating/Difficulty: Atcoder Beginner Contest
 // Language: C++17
 // Verdict: Accepted
